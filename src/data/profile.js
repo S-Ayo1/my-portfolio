@@ -5,7 +5,8 @@ export const profile = {
     'I build web and mobile apps with React and Flutter, and I am growing my skills one project at a time.',
   github: 'https://github.com/S-Ayo1',
   email: 'sherifafolabi04@gmail.com',
-  phone: '+234 123 456 7890',
+  phone: '+234 708 542 6523',
+  linkedin: 'https://www.linkedin.com/in/sherif-afolabi-59ab01452',
   photo: '',
   about: 
     'I am a software developer in the making. I have learned React for the web and Flutter for mobile apps, and I am now building projects to put that knowledge into practice.',
@@ -27,6 +28,7 @@ export const projects = [
       'A responsive furniture catalog website where visitors browse by category, view photos, prices and details, and order through WhatsApp.',
     tech: ['React', 'Vite', 'React Router', 'CSS'],
     github: 'https://github.com/S-Ayo1/rayan-furniture',
+    live: 'https://rayan-furniture-web.vercel.app/',
   },
   {
     title: 'Auth App',
@@ -41,6 +43,7 @@ export const projects = [
       'A React web app with sign up, login, a profile dashboard and edit profile, built with Firebase. It shares accounts and data with the Auth App.',
     tech: ['React', 'Firebase', 'Firestore', 'React Router'],
     github: 'https://github.com/S-Ayo1/auth-web',
+    live: 'https://auth-web-ecru.vercel.app',
   },
   {
     title: 'Rayan Furniture App',
@@ -55,6 +58,7 @@ export const projects = [
       'A movie discovery website built with React and the TMDB API. Browse trending, top rated and upcoming movies, view details and watch trailers.',
     tech: ['React', 'React Router', 'TMDB API', 'CSS'],
     github: 'https://github.com/S-Ayo1/flixbox-web',
+    live: 'https://flixbox-web-ebon.vercel.app',
   },
   {
     title: 'Flixbox App',

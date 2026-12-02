@@ -257,7 +257,7 @@ ul {
 .contact-list span {
   font-weight: 700;
   color: var(--primary);
-  min-width: 60px;
+  min-width: 80px;
 }
 
 .contact-list a {
@@ -372,6 +372,15 @@ ul {
 .project-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-links {
+  display: flex;
+  gap: 16px;
 }
 
 /* Small screens: stack the hero, visual on top */

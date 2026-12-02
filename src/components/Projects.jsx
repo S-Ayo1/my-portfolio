@@ -15,14 +15,26 @@ function Projects() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noreferrer"
-                className="project-link"
-              >
-                View on GitHub →
-              </a>
+              <div className="project-links">
+                {project.live && (
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link"
+                  >
+                    Live Demo ↗
+                  </a>
+                )}
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="project-link"
+                >
+                  View on GitHub →
+                </a>
+              </div>
             </article>
           ))}
         </div>
