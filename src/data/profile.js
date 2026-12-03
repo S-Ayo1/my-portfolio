@@ -8,8 +8,12 @@ export const profile = {
   phone: '+234 708 542 6523',
   linkedin: 'https://www.linkedin.com/in/sherif-afolabi-59ab01452',
   photo: '',
-  about: 
-    'I am a software developer in the making. I have learned React for the web and Flutter for mobile apps, and I am now building projects to put that knowledge into practice.',
+  about: [
+    'I\'m a software developer building web and mobile apps with React and Flutter. I came back to coding with a clear goal which is to grow from a beginner into an experienced developer by building real projects, one step at a time.',
+    'I\'ve built a movie discovery site that pulls live data from the TMDB API, a full furniture website and matching mobile app for a business, and a login and signup system that works across both a Flutter app and a React site on the same Firebase backend. An account created on the website can log in on the phone app, and the other way round.',
+    'I care about how things look as well as how they work. I enjoy turning a reference image into a clean interface, from glass style sign up pages to polished dashboards, and I like adding the details that make a product feel finished, such as friendly error messages, toast notifications, image galleries and video sections. I learn by building, shipping and improving, and every project on this site is on GitHub, and my web projects are live.',
+  ],
+  
 }
 
 export const skills = [
